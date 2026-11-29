@@ -818,6 +818,29 @@ section.block.hooklab#hooklab{padding-top:24px!important}
 .creatives{margin-top:24px}
 .cr-tags .cr-btn{white-space:nowrap}
 
+/* How I brief and test */
+.process{margin-top:72px;padding-top:40px;border-top:1px solid var(--line)}
+.process-head{max-width:760px}
+.process-head h3{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.2vw,42px);line-height:1.1;letter-spacing:-.01em;margin-top:10px}
+.process-head h3 em{color:var(--red)}
+.process-head p:not(.mc-label){color:var(--muted);font-size:17px;margin-top:14px}
+.process-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px;align-items:start}
+.pcard{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:28px 26px}
+.pcard-k{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--red)}
+.pcard h4{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.15;margin-top:8px}
+.pcard p{color:var(--muted);font-size:15px;margin-top:12px}
+.pcard strong,.pcard b{color:var(--ink);font-weight:600}
+.pcard-list{list-style:none;margin-top:14px;display:grid;gap:10px}
+.pcard-list li{font-size:15px;color:var(--muted);padding-top:10px;border-top:1px solid var(--line)}
+.pcard-list b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:2px}
+.script{list-style:none;margin-top:14px;display:grid;gap:8px}
+.script li{display:grid;grid-template-columns:62px 1fr;gap:10px;font-size:14.5px;color:var(--muted);padding-top:8px;border-top:1px solid var(--line)}
+.script li span{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:12.5px;color:var(--red);padding-top:2px}
+.script q{display:block;color:var(--ink);font-style:italic;margin-top:2px}
+.script q::before{content:"\201C"}.script q::after{content:"\201D"}
+.pcard-foot{border-top:1px solid var(--line);padding-top:12px}
+@media (max-width:899px){.process-grid{grid-template-columns:1fr}.process{margin-top:56px}}
+
 </style>
 </head>
 <body>
@@ -826,7 +849,7 @@ section.block.hooklab#hooklab{padding-top:24px!important}
   <div class="wrap">
     <div class="top-left"><a class="top-cv" href="assets/Anastasiia_Petrenko_CV_2026-11.pdf">CV</a><a class="top-name" href="#">Anastasiia Petrenko</a></div>
     <div class="status"><i></i> Open to remote roles &amp; freelance · EU</div>
-    <nav class="top-nav"><a href="#paid">Paid social</a><a href="#hooklab">Hook Lab</a><a href="#tool">Postroom</a><a href="#ap-growth-case-study">Growth case</a><a href="#strategy">Brand incubation</a><a href="#contact">Contact</a></nav>
+    <nav class="top-nav"><a href="#paid">Paid social</a><a href="#hooklab">Hook Lab</a><a href="#tool">Postroom</a><a href="#ap-growth-case-study">Growth case</a><a href="#strategy">Organic growth</a><a href="#contact">Contact</a></nav>
   </div>
 </header>
 
@@ -900,6 +923,43 @@ section.block.hooklab#hooklab{padding-top:24px!important}
         <div class="mc-head"><em>~54%</em> lower CPA in 6 weeks</div>
         <p><strong>Setup.</strong> Meta Ads Manager, subscription brand, same audiences and budgets on both sides; ad sets split by hook type, 8–10 new variants a week. Every variant started from a written hypothesis.<br><strong>Decision.</strong> Losers were cut on CPA per paid checkout; budget moved to the product-demo hook type, then scaled.<br><strong>Result.</strong> CPA ~$48 → ~$22 over six weeks (~54%), ROAS (return on ad spend) on the paid checkout campaigns held at 2.5–4.0×.</p>
         <div class="pills"><span>Meta Ads Manager</span><span>TikTok Ads</span><span>Creative testing</span></div>
+      </div>
+    </div>
+
+    <!-- HOW I BRIEF AND TEST (spec examples) -->
+    <div class="process" id="process">
+      <div class="process-head">
+        <p class="mc-label">How I brief and test</p>
+        <h3>The system behind the <em>−54%</em></h3>
+        <p>Client creatives are under NDA, so here is the same process applied to one of my spec brands, ZOLA Brow Soap Mini.</p>
+      </div>
+      <div class="process-grid">
+        <article class="pcard">
+          <span class="pcard-k">Spec · Hook-test plan</span>
+          <h4>One variable: the hook</h4>
+          <p><strong>Hypothesis.</strong> Brows are a show-don't-tell product, so a close-up demo in the first two seconds should beat a lifestyle opener: the result is visible straight away.</p>
+          <ul class="pcard-list">
+            <li><b>Setup</b> 4 hook types × 2 variants = 8 ads. Body and CTA identical; same audience and budget per ad set, split by hook type.</li>
+            <li><b>Hooks</b> Macro demo · Question (“Why do your brows drop by noon?”) · Before/after split · Lifestyle opener</li>
+            <li><b>Win condition</b> Lowest cost per purchase after a set minimum spend per ad. Hook rate and CTR are early signals, not the decision.</li>
+            <li><b>Decision</b> Cut the losers, move budget to the winning hook type, brief four new variants of it for next week.</li>
+            <li><b>Written down</b> Winner, losers, why we think it won, next test.</li>
+          </ul>
+        </article>
+        <article class="pcard">
+          <span class="pcard-k">Spec · UGC creator brief</span>
+          <h4>25–30 s script, 9:16</h4>
+          <p><strong>Creator.</strong> 22–35, natural make-up, phone in daylight by a window. Talk like you're telling a friend.</p>
+          <ol class="script">
+            <li><span>0–2 s</span><div>Macro: brush lifts flat brows and they stay. <q>Okay, I didn't believe this either.</q></div></li>
+            <li><span>2–6 s</span><div>To camera with the tin. <q>Gels, pencils, everything. My brows drop by lunch.</q></div></li>
+            <li><span>6–12 s</span><div>Wet spoolie, swipe, brush up. <q>Wet the brush, swipe the soap, brush up. That's it.</q></div></li>
+            <li><span>12–18 s</span><div>Split screen, 8 am vs 6 pm. <q>This is 8 am… and this is after a full day.</q></div></li>
+            <li><span>18–24 s</span><div>Tin next to a lipstick for size. <q>It's tiny, so it lives in my bag.</q></div></li>
+            <li><span>24–30 s</span><div>Smile, point down. <q>Link's below. Get the mini first.</q></div></li>
+          </ol>
+          <p class="pcard-foot"><strong>Deliverables.</strong> Main cut, 3 hook swaps (question, before/after, sound-off text hook), 1 captioned no-voiceover version.</p>
+        </article>
       </div>
     </div>
   </div>
@@ -994,8 +1054,8 @@ section.block.hooklab#hooklab{padding-top:24px!important}
 <!-- STRATEGY -->
 <section class="block strategy" id="strategy">
   <div class="wrap">
-    <p class="sec-k">05 · Brand incubation</p>
-    <h2>Brand incubation</h2>
+    <p class="sec-k">05 · Organic growth</p>
+    <h2>Organic <em>growth</em></h2>
     <p class="sub">I research what works in the market, define how the brand should sound, turn it into a publishing plan, then check the numbers and adjust.</p>
 
     <div class="strat-grid" style="grid-template-columns:1fr;max-width:760px">
