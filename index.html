@@ -862,15 +862,16 @@ section.block.hooklab#hooklab{padding-top:24px!important}
 .imin-go{display:inline-flex;gap:8px;align-items:center;margin-top:24px;background:var(--coral);color:#1a1412;text-decoration:none;font-weight:600;border-radius:999px;padding:12px 22px;transition:transform .2s,background .2s}
 .imin-go:hover{transform:translateY(-2px);background:#ff906f}
 .imin-note{font-size:13px;color:#8f8880;margin-top:14px}
-.imin-stage{position:relative;height:500px}
-.imin-phone{position:absolute;top:50%;width:min(232px,38%);aspect-ratio:480/759;margin:0;border-radius:30px;padding:7px;background:#0b0b0d;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 40px 60px -30px rgba(0,0,0,.8);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
-.imin-phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:24px}
-.imin-phone figcaption{position:absolute;bottom:-30px;left:50%;transform:translateX(-50%);font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:#8f8880}
-.imin-phone--c{left:50%;z-index:2;transform:translate(-50%,-50%);width:min(256px,42%)}
-.imin-phone--l{left:2%;transform:translateY(-46%) rotate(-7deg);opacity:.92}
-.imin-phone--r{right:2%;transform:translateY(-46%) rotate(7deg);opacity:.92}
-.imin-stage:hover .imin-phone--l{transform:translate(-14px,-48%) rotate(-10deg)}
-.imin-stage:hover .imin-phone--r{transform:translate(14px,-48%) rotate(10deg)}
+.imin-stage{position:relative;width:100%;max-width:440px;aspect-ratio:1/.8;margin:0 auto 28px}
+.imin-phone{position:absolute;top:50%;width:37%;aspect-ratio:640/1012;margin:0;border-radius:24px;padding:5px;background:#0b0b0d;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 30px 50px -28px rgba(0,0,0,.8);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.imin-phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:19px}
+.imin-phone figcaption{position:absolute;bottom:-26px;left:50%;transform:translateX(-50%);font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:#8f8880}
+.imin-phone--c{left:50%;z-index:2;transform:translate(-50%,-50%);width:43%}
+.imin-phone--l{left:3%;transform:translateY(-47%) rotate(-7deg);opacity:.92}
+.imin-phone--r{right:3%;transform:translateY(-47%) rotate(7deg);opacity:.92}
+.imin-phone--l figcaption,.imin-phone--r figcaption{transform:translateX(-50%) rotate(0)}
+.imin-stage:hover .imin-phone--l{transform:translate(-10px,-48%) rotate(-10deg)}
+.imin-stage:hover .imin-phone--r{transform:translate(10px,-48%) rotate(10deg)}
 .imin-kpis{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:44px}
 .imin-kpis li{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:18px 18px 20px;display:flex;flex-direction:column;gap:4px}
 .imin-kpis .num{font-family:var(--mono);font-weight:600;font-size:clamp(22px,2vw,28px);letter-spacing:-.03em;color:var(--coral);white-space:nowrap;line-height:1.1}
@@ -889,8 +890,8 @@ section.block.hooklab#hooklab{padding-top:24px!important}
 .imin-learn li{font-size:14px;line-height:1.55;color:#b6aea6;padding-left:14px;border-left:2px solid var(--coral)}
 .imin-learn b{display:block;color:#fff;font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:3px}
 @media (max-width:1100px){.imin-kpis{grid-template-columns:1fr 1fr}}
-@media (max-width:899px){.imin-top,.imin-bottom{grid-template-columns:1fr}.imin-panel{padding:32px 22px 28px}.imin-stage{height:420px}.imin{margin-top:56px}}
-@media (max-width:560px){.imin-stage{height:auto;aspect-ratio:1/1;margin-top:8px}.imin-phone{width:42%}.imin-phone--c{width:52%}.imin-funnel li{grid-template-columns:minmax(0,.8fr) 34px minmax(0,1.4fr);gap:8px;font-size:13px}.imin-kpis{grid-template-columns:1fr}}
+@media (max-width:899px){.imin-top,.imin-bottom{grid-template-columns:1fr}.imin-panel{padding:32px 22px 28px}.imin{margin-top:56px}}
+@media (max-width:560px){.imin-stage{max-width:340px}.imin-funnel li{grid-template-columns:minmax(0,.8fr) 34px minmax(0,1.4fr);gap:8px;font-size:13px}.imin-kpis{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.imin-phone{transition:none}}
 
 .hero h1.h1-long{font-size:clamp(44px,5.4vw,80px)}
@@ -1114,9 +1115,9 @@ section.block.hooklab#hooklab{padding-top:24px!important}
             <p class="imin-note">Final project · Warsaw IT School 5.0 × Genesis</p>
           </div>
           <div class="imin-stage" aria-label="Imin home screen in Polish, English and Ukrainian">
-            <figure class="imin-phone imin-phone--l"><img src="assets/img/imin/pl-dark.webp" width="480" height="759" loading="lazy" alt="Imin home screen in Polish, dark theme"><figcaption>PL</figcaption></figure>
-            <figure class="imin-phone imin-phone--c"><img src="assets/img/imin/en-light.webp" width="480" height="759" loading="lazy" alt="Imin home screen in English: Find your people. From no one to go with to see you at seven."><figcaption>EN</figcaption></figure>
-            <figure class="imin-phone imin-phone--r"><img src="assets/img/imin/uk-dark.webp" width="480" height="759" loading="lazy" alt="Imin home screen in Ukrainian, dark theme"><figcaption>UK</figcaption></figure>
+            <figure class="imin-phone imin-phone--l"><img src="assets/img/imin/pl-dark.webp" width="640" height="1012" loading="lazy" alt="Imin home screen in Polish, dark theme"><figcaption>PL</figcaption></figure>
+            <figure class="imin-phone imin-phone--c"><img src="assets/img/imin/en-light.webp" width="640" height="1012" loading="lazy" alt="Imin home screen in English: Find your people. From no one to go with to see you at seven."><figcaption>EN</figcaption></figure>
+            <figure class="imin-phone imin-phone--r"><img src="assets/img/imin/uk-dark.webp" width="640" height="1012" loading="lazy" alt="Imin home screen in Ukrainian, dark theme"><figcaption>UK</figcaption></figure>
           </div>
         </div>
 
