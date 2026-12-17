@@ -845,22 +845,53 @@ section.block.hooklab#hooklab{padding-top:24px!important}
 @media (max-width:899px){.process-grid{grid-template-columns:1fr}.process{margin-top:56px}.pcard--wide .pcard-list{grid-template-columns:1fr}}
 
 /* 03B · Imin */
-.imin{margin-top:72px;padding-top:40px;border-top:1px solid var(--line)}
-.imin-head{max-width:780px}
-.imin-head h3{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.4vw,44px);line-height:1.08;letter-spacing:-.015em;margin-top:10px}
-.imin-head h3 em{color:var(--red)}
-.imin-lead{color:var(--muted);font-size:17px;margin-top:14px}
-.imin-link{display:inline-block;margin-top:14px;font-size:15px;color:var(--ink)}
-.imin-kpis{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
-.imin-kpis li{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px 20px 22px;display:flex;flex-direction:column;gap:10px}
-.imin-kpis .num{font-family:var(--mono,ui-monospace);font-weight:600;font-size:clamp(24px,2.2vw,30px);line-height:1.05;letter-spacing:-.03em;color:var(--red);white-space:nowrap}
-.imin-kpis li > span:last-child{font-size:14px;line-height:1.5;color:var(--muted)}
-.imin-kpis b{color:var(--ink);font-weight:600}
-.imin-notes{margin-top:28px;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:26px}
-.imin-notes .pcard-list{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px}
+.imin{margin-top:72px}
+.imin-panel{--coral:#ff7a59;--lav:#8b7cf6;position:relative;overflow:hidden;border-radius:28px;padding:48px 48px 40px;color:#f4efe8;background:
+  radial-gradient(60% 55% at 78% 18%,rgba(255,122,89,.28),transparent 70%),
+  radial-gradient(45% 50% at 58% 70%,rgba(139,124,246,.22),transparent 70%),
+  #17161b;box-shadow:0 40px 80px -50px rgba(20,10,30,.6)}
+.imin-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center}
+.imin-k{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--coral)}
+.imin-copy h3{font-family:var(--serif);font-weight:400;font-size:clamp(32px,3.6vw,50px);line-height:1.04;letter-spacing:-.015em;margin-top:14px;color:#fff}
+.imin-copy h3 em{color:var(--coral)}
+.imin-logo{display:block;font-family:var(--sans);font-weight:800;font-size:.62em;letter-spacing:-.04em;margin-bottom:6px;position:relative;width:max-content}
+.imin-logo::before{content:"";position:absolute;left:.02em;top:-.08em;width:.2em;height:.2em;border-radius:50%;background:var(--coral)}
+.imin-lead{color:#c9c2ba;font-size:16.5px;line-height:1.6;margin-top:16px;max-width:46ch}
+.imin-langs{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.imin-langs span{font-family:var(--mono);font-size:12px;letter-spacing:.06em;border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:5px 11px;color:#eee7df}
+.imin-go{display:inline-flex;gap:8px;align-items:center;margin-top:24px;background:var(--coral);color:#1a1412;text-decoration:none;font-weight:600;border-radius:999px;padding:12px 22px;transition:transform .2s,background .2s}
+.imin-go:hover{transform:translateY(-2px);background:#ff906f}
+.imin-note{font-size:13px;color:#8f8880;margin-top:14px}
+.imin-stage{position:relative;height:500px}
+.imin-phone{position:absolute;top:50%;width:min(232px,38%);aspect-ratio:480/759;margin:0;border-radius:30px;padding:7px;background:#0b0b0d;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 40px 60px -30px rgba(0,0,0,.8);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.imin-phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:24px}
+.imin-phone figcaption{position:absolute;bottom:-30px;left:50%;transform:translateX(-50%);font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:#8f8880}
+.imin-phone--c{left:50%;z-index:2;transform:translate(-50%,-50%);width:min(256px,42%)}
+.imin-phone--l{left:2%;transform:translateY(-46%) rotate(-7deg);opacity:.92}
+.imin-phone--r{right:2%;transform:translateY(-46%) rotate(7deg);opacity:.92}
+.imin-stage:hover .imin-phone--l{transform:translate(-14px,-48%) rotate(-10deg)}
+.imin-stage:hover .imin-phone--r{transform:translate(14px,-48%) rotate(10deg)}
+.imin-kpis{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:44px}
+.imin-kpis li{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:18px 18px 20px;display:flex;flex-direction:column;gap:4px}
+.imin-kpis .num{font-family:var(--mono);font-weight:600;font-size:clamp(22px,2vw,28px);letter-spacing:-.03em;color:var(--coral);white-space:nowrap;line-height:1.1}
+.imin-kpis b{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#fff;font-weight:600;margin-top:6px}
+.imin-kpis li > span:last-child{font-size:13.5px;line-height:1.5;color:#b6aea6}
+.imin-bottom{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px;margin-top:28px}
+.imin-funnel{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:22px 22px 18px}
+.imin-funnel ol{list-style:none;margin-top:16px;display:grid;gap:12px}
+.imin-funnel li{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(0,1.3fr);align-items:center;gap:12px;font-size:14px;color:#b6aea6}
+.imin-funnel .bar{height:12px;border-radius:999px;background:rgba(255,255,255,.08);position:relative;overflow:hidden}
+.imin-funnel .bar::after{content:"";position:absolute;inset:0 auto 0 0;width:max(var(--w),6px);border-radius:inherit;background:linear-gradient(90deg,var(--lav),#b3a9ff)}
+.imin-funnel li.hot .bar::after{background:linear-gradient(90deg,var(--coral),#ffb199)}
+.imin-funnel b{font-family:var(--mono);color:#fff;font-weight:600;text-align:right}
+.imin-funnel em{font-family:inherit;font-style:normal;color:var(--coral);font-weight:600}
+.imin-learn{list-style:none;display:grid;gap:14px;align-content:start}
+.imin-learn li{font-size:14px;line-height:1.55;color:#b6aea6;padding-left:14px;border-left:2px solid var(--coral)}
+.imin-learn b{display:block;color:#fff;font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:3px}
 @media (max-width:1100px){.imin-kpis{grid-template-columns:1fr 1fr}}
-@media (max-width:899px){.imin-notes .pcard-list{grid-template-columns:1fr}.imin{margin-top:56px}}
-@media (max-width:560px){.imin-kpis{grid-template-columns:1fr}}
+@media (max-width:899px){.imin-top,.imin-bottom{grid-template-columns:1fr}.imin-panel{padding:32px 22px 28px}.imin-stage{height:420px}.imin{margin-top:56px}}
+@media (max-width:560px){.imin-stage{height:auto;aspect-ratio:1/1;margin-top:8px}.imin-phone{width:42%}.imin-phone--c{width:52%}.imin-funnel li{grid-template-columns:minmax(0,.8fr) 34px minmax(0,1.4fr);gap:8px;font-size:13px}.imin-kpis{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.imin-phone{transition:none}}
 
 .hero h1.h1-long{font-size:clamp(44px,5.4vw,80px)}
 @media (max-width:899px){.hero-proof{grid-template-columns:1fr 1fr!important}}
@@ -1072,27 +1103,47 @@ section.block.hooklab#hooklab{padding-top:24px!important}
 
     <!-- IMIN (03B) -->
     <article class="imin" id="imin">
-      <div class="imin-head">
-        <p class="mc-label">03B · 0→1 subscription MVP · paid demand test · Warsaw, Dec 2026</p>
-        <h3>Imin: from strangers to <em>“I’m in”</em></h3>
-        <p class="imin-lead">I co-built a trilingual (PL / EN / UK) web app that matches Warsaw newcomers into small offline groups, then ran the whole validation loop on it: customer interviews and Van Westendorp pricing research, five localized Meta ad angles, a 15-step onboarding quiz with custom event tracking, and subscription unit economics with KPI gates before any city scale-up. Final project for Warsaw IT School 5.0 × Genesis.</p>
-        <a class="imin-link ulink" href="https://imin-lilac.vercel.app/" target="_blank" rel="noopener">imin-lilac.vercel.app ↗</a>
-      </div>
+      <div class="imin-panel">
+        <div class="imin-top">
+          <div class="imin-copy">
+            <p class="imin-k">03B · 0→1 MVP · paid demand test · Warsaw, Dec 2026</p>
+            <h3><span class="imin-logo">imin</span> from strangers to <em>“I’m in”</em></h3>
+            <p class="imin-lead">A web app that matches Warsaw newcomers into small offline groups. I co-built it, then ran the full validation loop: customer interviews, Van Westendorp pricing, five localized Meta ad angles, a tracked 15-step onboarding quiz and KPI-gated unit economics.</p>
+            <div class="imin-langs"><span>PL</span><span>EN</span><span>UK</span><span>Light &amp; dark</span><span>Installable web app</span></div>
+            <a class="imin-go" href="https://imin-lilac.vercel.app/" target="_blank" rel="noopener">Open the live MVP <span aria-hidden="true">↗</span></a>
+            <p class="imin-note">Final project · Warsaw IT School 5.0 × Genesis</p>
+          </div>
+          <div class="imin-stage" aria-label="Imin home screen in Polish, English and Ukrainian">
+            <figure class="imin-phone imin-phone--l"><img src="assets/img/imin/pl-dark.webp" width="480" height="759" loading="lazy" alt="Imin home screen in Polish, dark theme"><figcaption>PL</figcaption></figure>
+            <figure class="imin-phone imin-phone--c"><img src="assets/img/imin/en-light.webp" width="480" height="759" loading="lazy" alt="Imin home screen in English: Find your people. From no one to go with to see you at seven."><figcaption>EN</figcaption></figure>
+            <figure class="imin-phone imin-phone--r"><img src="assets/img/imin/uk-dark.webp" width="480" height="759" loading="lazy" alt="Imin home screen in Ukrainian, dark theme"><figcaption>UK</figcaption></figure>
+          </div>
+        </div>
 
-      <ul class="imin-kpis">
-        <li><span class="num">3.69%</span><span><b>CTR</b> at $0.24 CPC over 5,554 impressions: a $48.56 cold Meta test in Warsaw ($8.74 CPM vs. an $8.87 market benchmark)</span></li>
-        <li><span class="num">5</span><span><b>ad angles</b> shipped in PL and EN: loneliness meme, Friday plans, dating-app fatigue, new city, hobby crew. The meme drove 43% of completed profiles</span></li>
-        <li><span class="num">29 zł</span><span><b>a month</b>, set from interviews (n=16) and a Van Westendorp 25–40 zł window, plus a 20 zł no-show deposit built into the product</span></li>
-        <li><span class="num">1.34 → 2.68</span><span><b>modelled 3-year LTV/CAC</b>: $29.52 LTV on a $22.06 base CAC, falling to $11.03 with referral and host loops. Scaling gated at ≤ $3.95 per registration</span></li>
-      </ul>
-
-      <div class="imin-notes">
-        <p class="mc-label">What the custom tracking showed · 207 quiz starts → 7 completed profiles</p>
-        <ul class="pcard-list">
-          <li><b>Pixel undercount</b> My own tracker put paid registration cost at $6.07 ($4.86 blended with organic). Meta Pixel reported $9.71, and couldn’t tie sign-ups to individual ad angles.</li>
-          <li><b>The real bottleneck</b> Account-to-profile completion was 77.8% (7/9) and quiz-end to sign-up click 72.4% (21/29). Only 14% (29/207) finished the 15-screen quiz, so the quiz gets shortened before budget goes up.</li>
-          <li><b>KPI-gated roadmap</b> The $48.56 test is a demand signal, not steady-state CAC. New cities wait for ≥ 40% event activation, ≥ 80% attendance and ≥ 8% payer conversion.</li>
+        <ul class="imin-kpis">
+          <li><span class="num">3.69%</span><b>CTR</b><span>$0.24 CPC · 5,554 impressions on a $48.56 cold Meta test ($8.74 CPM vs. $8.87 benchmark)</span></li>
+          <li><span class="num">5</span><b>ad angles, PL &amp; EN</b><span>Loneliness meme, Friday plans, dating-app fatigue, new city, hobby crew. The meme drove 43% of completed profiles</span></li>
+          <li><span class="num">29 zł</span><b>a month</b><span>From interviews (n=16) and a 25–40 zł Van Westendorp window, plus a 20 zł no-show deposit in code</span></li>
+          <li><span class="num">1.34→2.68</span><b>3-year LTV/CAC, modelled</b><span>$29.52 LTV on $22.06 base CAC, down to $11.03 with referral &amp; host loops</span></li>
         </ul>
+
+        <div class="imin-bottom">
+          <div class="imin-funnel">
+            <p class="imin-k">Custom event tracking · where people dropped</p>
+            <ol>
+              <li style="--w:100%"><span class="bar"></span><b>207</b><span>started the quiz</span></li>
+              <li style="--w:14%" class="hot"><span class="bar"></span><b>29</b><span>finished it · <em>14%</em>, the bottleneck</span></li>
+              <li style="--w:10.1%"><span class="bar"></span><b>21</b><span>clicked sign-up · 72.4%</span></li>
+              <li style="--w:4.3%"><span class="bar"></span><b>9</b><span>created an account</span></li>
+              <li style="--w:3.4%"><span class="bar"></span><b>7</b><span>completed a profile · 77.8%</span></li>
+            </ol>
+          </div>
+          <ul class="imin-learn">
+            <li><b>Pixel undercount</b>My tracker put paid registration cost at $6.07 ($4.86 blended). Meta Pixel said $9.71 and couldn’t tie sign-ups to ad angles.</li>
+            <li><b>Fix before spend</b>Shorten the 15-screen quiz first; everything after it already converts at 70%+.</li>
+            <li><b>KPI-gated scale</b>The test is a demand signal, not steady-state CAC. New cities wait for ≥ 40% activation, ≥ 80% attendance, ≥ 8% payers and ≤ $3.95 per registration.</li>
+          </ul>
+        </div>
       </div>
     </article>
   </div>
